@@ -1,13 +1,13 @@
 This guide will help you get setup with Jakcodex/Muledump for the first time.
 
-## Index
+# Index
 <a href="#jakcodex-requirements">Requirements</a>
 <br><a href="#jakcodex-versions">Muledump Versions</a>
 <br><a href="#jakcodex-setup">Account Setup</a>
 
-## <a id="jakcodex-requirements"></a><a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a>
+# <a id="jakcodex-requirements"></a>Requirements
 
-A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome.
+A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome. You can read more about this at the <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page.
 
 #### Step 1 - Install Extension
 
@@ -29,15 +29,15 @@ Just be aware that sometimes the CORS extension needs you to switch it off and b
 
 Hopefully in the future Deca will allow cross-origin requests to Appspot removing the need for this extension :)
 
-## <a id="jakcodex-versions"></a>Muledump Versions
+# <a id="jakcodex-versions"></a>Muledump Versions
 
-Jakcodex/Muledump is offered in two formats:
+Jakcodex/Muledump is offered in two versions:
 
 ### [Muledump Online](https://jakcodex.github.io/muledump/muledump.html)
 
 Loads directly from Github into your browser and stores all configuration data on your computer. This version is automatically updated with new versions.
 
-<a href="#jakcodex-accountsetup">Skip to Account Setup Instructions</a>
+<a href="#jakcodex-setup">Skip to Account Setup Instructions</a>
 
 ### [Muledump Local](https://github.com/jakcodex/muledump/releases)
 
@@ -45,9 +45,66 @@ Download and installed on your computer. Update only when you want to.
 
 #### Step 1 - Download Muledump
 
-You can download the latest release from <a href="https://github.com/jakcodex/muledump/releases"
- target="_blank">https://github.com/jakcodex/muledump/releases</a>.
+You can download the latest release from [https://github.com/jakcodex/muledump/releases](https://github.com/jakcodex/muledump/releases). Save it somewhere safe.
 
+<img src="https://i.imgur.com/GtXBm3R.png">
 
+#### Step 2 - Extract Muledump from Zip
 
-# <a id="setupandinstall"></a>Setup and Installation
+Right click on the zip file and choose "Extract" or "Extract here".
+
+Picture will come, but my Windows install doesn't have the default Explorer extraction menus available. 
+
+#### Step 3 - Running Muledump
+
+Open the folder (and maybe the folder inside that one) until you find muledump.html. Double click the file to open it in your browser.
+
+# <a id="jakcodex-setup"></a>Account Setup
+
+Jakcodex/Muledump is built with SetupTools to assist you in managing and configuring Muledump. There is no need to edit an accounts.js file. All data is stored in your browser's local storage.
+
+#### Step 1 - Introduction
+
+<img src="https://i.imgur.com/DRirdcQ.png">
+
+If you're not already familiar with Muledump or SetupTools, check out the Overview and Introduction links. If you're been following this guide properly you can skip over Requirements here.
+
+This guide assumes you are a new user has never used Muledump before. Go ahead and follow the New User link.
+
+If you are an existing Muledump user with an accounts.js file you can follow the Accounts.js Import link.
+
+#### Step 2 - Accounts.js Import
+ 
+This step is entirely optional. The use of an accounts.js file is no longer required in Jakcodex/Muledump.
+
+If you don't know what an accounts.js file is or do not have one, just skip this step and head over to Step 3.
+
+Muledump Local users with an accounts.js file in their Muledump folder can click "setup" and quickly run thru accounts.js import.
+
+<img src="https://i.imgur.com/ai3cb9r.png">
+
+To upload an accounts.js file, click "Choose File" and select your accounts.js file. 
+
+If you need to use manual mode, then paste the file contents into the text box.
+
+#### Step 3 - Accounts Manager
+
+<img src="https://i.imgur.com/p7J6RFg.png">
+
+Add and review all of your accounts and click Save Accounts.
+
+#### Step 4 - Create a Backup
+
+<img src="https://i.imgur.com/ew4Gtir.png">
+
+Jakcodex/Muledump includes a backup management system keeping backups of your Muledump configuration. 
+
+It is recommended you create and download a backup so you can quickly restore your Muledump experience at a later date.
+
+<img src="https://i.imgur.com/EvwQcIL.png">
+
+Save it somewhere safe and secure. It contains all your account usernames and passwords.
+
+#### Step 5 - Reload
+
+Refresh the page and you're all set!
