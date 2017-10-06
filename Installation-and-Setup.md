@@ -5,7 +5,7 @@ This guide will help you get setup with Jakcodex/Muledump for the first time.
 <br><a href="#jakcodex-versions">Muledump Versions</a>
 <br><a href="#jakcodex-setup">Account Setup</a>
 
-## <div id="jakcodex-requirements"><a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a></div>
+## <a id="jakcodex-requirements"></a><a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a>
 
 A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome.
 
@@ -29,18 +29,25 @@ Just be aware that sometimes the CORS extension needs you to switch it off and b
 
 Hopefully in the future Deca will allow cross-origin requests to Appspot removing the need for this extension :)
 
-## <div id="jakcodex-versions">Muledump Versions</div>
+## <a id="jakcodex-versions"></a>Muledump Versions
 
 Jakcodex/Muledump is offered in two formats:
 
-## [Muledump Online](https://jakcodex.github.io/muledump/muledump.html)
+### [Muledump Online](https://jakcodex.github.io/muledump/muledump.html)
 
 Loads directly from Github into your browser and stores all configuration data on your computer. This version is automatically updated with new versions.
 
-<a href="#jakcodex-setupandinstall">Skip to Account Setup Instructions</a>
+<a href="#jakcodex-accountsetup">Skip to Account Setup Instructions</a>
 
-## [Muledump Local](https://github.com/jakcodex/muledump/releases)
+### [Muledump Local](https://github.com/jakcodex/muledump/releases)
 
 Download and installed on your computer. Update only when you want to.
 
-# <div id="setupandinstall">Setup and Installation</div>
+#### Step 1 - Download Muledump
+
+You can download the latest release from <a href="https://github.com/jakcodex/muledump/releases"
+ target="_blank">https://github.com/jakcodex/muledump/releases</a>.
+
+
+
+# <a id="setupandinstall"></a>Setup and Installation
