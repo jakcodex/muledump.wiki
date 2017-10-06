@@ -75,7 +75,9 @@ If you are an existing Muledump user with an accounts.js file you can follow the
 
 #### Step 2 - Accounts.js Import
  
-This step is entirely optional. The use of an accounts.js file is no longer required in Jakcodex/Muledump.
+This step is entirely optional. 
+
+The use of an accounts.js file is no longer required in Jakcodex/Muledump.
 
 If you don't know what an accounts.js file is or do not have one, just skip this step and head over to Step 3.
 
