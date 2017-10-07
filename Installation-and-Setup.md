@@ -65,7 +65,7 @@ Jakcodex/Muledump is built with SetupTools to assist you in managing and configu
 
 #### Step 1 - Introduction
 
-<img src="https://i.imgur.com/DRirdcQ.png">
+<img src="https://i.imgur.com/0ihAIv3.png">
 
 If you're not already familiar with Muledump or SetupTools, check out the Overview and Introduction links. If you're been following this guide properly you can skip over Requirements here.
 
