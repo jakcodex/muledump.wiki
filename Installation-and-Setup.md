@@ -1,7 +1,5 @@
 This guide will help you get setup with Jakcodex/Muledump for the first time.
 
-This guide assumes you are getting setup with Google Chrome as your browser.
-
 # Index
 <a href="#jakcodex-requirements">Requirements</a>
 <br><a href="#jakcodex-versions">Muledump Versions</a>
