@@ -1,6 +1,8 @@
 This guide will help you get setup with Jakcodex/Muledump for the first time.
 
-This guide assumes you are getting setup with Google Chrome as your browser. The <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page provides information for Safari, Opera, and Firefox.
+This guide assumes you are getting setup with Google Chrome as your browser. 
+
+The <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page provides information for Safari, Opera, and Firefox.
 
 # Index
 <a href="#jakcodex-requirements">Requirements</a>
