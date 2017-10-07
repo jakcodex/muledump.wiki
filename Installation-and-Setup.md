@@ -97,7 +97,7 @@ Add and review all of your accounts and click Save Accounts.
 
 #### Step 4 - Create a Backup
 
-<img src="https://i.imgur.com/ew4Gtir.png">
+<img src="https://i.imgur.com/RTFaWf2.png">
 
 Jakcodex/Muledump includes a backup management system keeping backups of your Muledump configuration. 
 
