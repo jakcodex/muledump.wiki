@@ -4,6 +4,7 @@ This guide will help you get setup with Jakcodex/Muledump for the first time.
 <a href="#jakcodex-requirements">Requirements</a>
 <br><a href="#jakcodex-versions">Muledump Versions</a>
 <br><a href="#jakcodex-setup">Account Setup</a>
+<br><a href="#jakcodex-about">About Muledump</a>
 
 # <a id="jakcodex-requirements"></a>Requirements
 
@@ -128,3 +129,27 @@ Refresh the page and you're all set!
 If you have problems connecting to your account, the CORS Assistant will attempt to help you resolve the problem.
 
 <img src="https://i.imgur.com/tt21Vtd.png">
+
+# <a id="jakcodex-about"></a>About Muledump
+
+Muledump displays a lot of information about your account. Character stats, progress, inventory, equipment, backpacks, vaults, gift chests, and more.
+
+<img src="https://i.imgur.com/Ru19vtP.png">
+
+It also shows your character progress, stats, and goals.
+
+<img src="https://i.imgur.com/KI7t5ux.png">
+
+Click the setup button to open the SetupTools menu.
+
+<img src="https://i.imgur.com/GluGKqc.png">
+
+There are a large number of settings you can configure.
+
+<img src="https://i.imgur.com/OuG5j3v.png">
+
+## Feature Requests
+
+Have any features you would like to see in Muledump? 
+
+You can either message [Jakisaurus](https://www.reddit.com/message/compose?to=jakisaurus&subject=Muledump%20support&message=) on Reddit or open a new [issue](https://github.com/jakcodex/muledump/issues) on Github if one doesn't exist already.
