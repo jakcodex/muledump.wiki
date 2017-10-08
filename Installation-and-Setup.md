@@ -159,4 +159,4 @@ There are a large number of settings you can configure.
 
 Have any features you would like to see in Muledump? 
 
-You can either message [Jakisaurus](https://www.reddit.com/message/compose?to=jakisaurus&subject=Muledump%20support&message=) on Reddit or open a new [issue](https://github.com/jakcodex/muledump/issues) on Github if one doesn't exist already.
+You can either message [Jakisaurus](https://www.reddit.com/message/compose?to=jakisaurus&subject=Muledump%20feedback&message=) on Reddit or open a new [issue](https://github.com/jakcodex/muledump/issues) on Github if one doesn't exist already.
