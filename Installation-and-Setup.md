@@ -7,7 +7,7 @@ This guide will help you get setup with Jakcodex/Muledump for the first time.
 
 # <a id="jakcodex-requirements"></a>Requirements
 
-A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome. You can read more about this at the <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page.
+A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome. You can read more about this and other browsers at the <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page.
 
 #### Step 1 - Install Extension
 
@@ -15,13 +15,17 @@ You must install the [Allow-Control-Allow-Origin: *](https://chrome.google.com/w
 
 #### Step 2 - Configure Extension
 
-Once installed a "CORS" icon will show up in the upper right corner of your browser. Open the CORS menu and remove the default Intercepted URLs list. Then add: `https://realmofthemadgodhrd.appspot.com/*`
+Once installed a "CORS" icon will show up in the upper right corner of your browser. 
+
+Open the CORS menu and remove the default Intercepted URLs list. Then add: `https://realmofthemadgodhrd.appspot.com/*`
 
 It should look like this:
 
 <div style="margin: 10px; border: 2px solid #000000; padding: 10px;">
     <img src="https://i.imgur.com/IzO1jHn.png">
 </div>
+
+Failure to properly configure the CORS extension can cause issues browsing other websites.
 
 #### Step 3 - That's it!
 
@@ -51,9 +55,11 @@ You can download the latest release from [https://github.com/jakcodex/muledump/r
 
 #### Step 2 - Extract Muledump from Zip
 
-Right click on the zip file and choose "Extract" or "Extract here".
+Right click on the zip file and choose "Extract here".
 
-Picture will come, but my Windows install doesn't have the default Explorer extraction menus available. 
+<img src="https://i.imgur.com/9Z6jxGU.png">
+
+Note: The path for the zip may vary. Check where you saved it.
 
 #### Step 3 - Running Muledump
 
@@ -61,7 +67,9 @@ Open the folder (and maybe the folder inside that one) until you find muledump.h
 
 # <a id="jakcodex-setup"></a>Account Setup
 
-Jakcodex/Muledump is built with SetupTools to assist you in managing and configuring Muledump. There is no need to edit an accounts.js file. All data is stored in your browser's local storage.
+Jakcodex/Muledump is built with SetupTools to assist you in managing and configuring Muledump. 
+
+There is no need to edit an accounts.js file. All data is stored in your browser's local storage.
 
 #### Step 1 - Introduction
 
@@ -69,7 +77,7 @@ Jakcodex/Muledump is built with SetupTools to assist you in managing and configu
 
 If you're not already familiar with Muledump or SetupTools, check out the Overview and Introduction links. If you're been following this guide properly you can skip over Requirements here.
 
-This guide assumes you are a new user has never used Muledump before. Go ahead and follow the New User link.
+This guide assumes you are a new user who has never used Muledump before. Go ahead and follow the New User link.
 
 If you are an existing Muledump user with an accounts.js file you can follow the Accounts.js Import link.
 
@@ -81,13 +89,13 @@ The use of an accounts.js file is no longer required in Jakcodex/Muledump.
 
 If you don't know what an accounts.js file is or do not have one, just skip this step and head over to Step 3.
 
-Muledump Local users with an accounts.js file in their Muledump folder can click "setup" and quickly run thru accounts.js import.
-
 <img src="https://i.imgur.com/ai3cb9r.png">
 
 To upload an accounts.js file, click "Choose File" and select your accounts.js file. 
 
 If you need to use manual mode, then paste the file contents into the text box.
+
+Muledump Local users with an accounts.js file in their Muledump folder can click "setup" and quickly run thru accounts.js import.
 
 #### Step 3 - Accounts Manager
 
@@ -97,16 +105,26 @@ Add and review all of your accounts and click Save Accounts.
 
 #### Step 4 - Create a Backup
 
-<img src="https://i.imgur.com/RTFaWf2.png">
+<img src="https://i.imgur.com/fWvnthU.png">
 
 Jakcodex/Muledump includes a backup management system keeping backups of your Muledump configuration. 
 
 It is recommended you create and download a backup so you can quickly restore your Muledump experience at a later date.
 
-<img src="https://i.imgur.com/EvwQcIL.png">
+<img src="https://i.imgur.com/NadWJRM.png">
 
 Save it somewhere safe and secure. It contains all your account usernames and passwords.
+
+Automatic and manual backups are stored in your browser's local storage; however, they can accidentally be deleted.
+
+<img src="https://i.imgur.com/tXxlqdt.png">
 
 #### Step 5 - Reload
 
 Refresh the page and you're all set!
+
+### Troubleshooting
+
+If you have problems connecting to your account, the CORS Assistant will attempt to help you resolve the problem.
+
+<img src="https://i.imgur.com/tt21Vtd.png">
