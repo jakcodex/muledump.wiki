@@ -1,10 +1,17 @@
-This guide will help you get setup with Jakcodex/Muledump for the first time.
+This guide will help you get setup with [Jakcodex/Muledump](https://github.com/jakcodex/muledump) for the first time.
 
 # Index
-<a href="#requirements">Requirements</a>
+<a href="#about-jakcodexmuledump">About Jakcodex/Muledump</a>
+<br><a href="#requirements">Requirements</a>
 <br><a href="#muledump-versions">Muledump Versions</a>
-<br><a href="#account-setup">Account Setup</a>
+<br><a href="#account-setup">Getting Setup</a>
 <br><a href="#about-muledump">About Muledump</a>
+
+# About Jakcodex/Muledump
+
+A fork of the original Muledump by Atomizer, Jakcodex/Muledump was originally created to address the broken state original Muledump had found itself in. It is fully compliant with Deca rate limiting, has an in-browser installation manager, and includes many new features.
+
+Check out the [Github page](https://github.com/jakcodex/muledump) to read more about Jakcodex/Muledump.
 
 # Requirements
 
