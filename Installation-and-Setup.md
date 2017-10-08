@@ -141,7 +141,7 @@ If you have problems connecting to your account, the CORS Assistant will attempt
 
 Muledump displays a lot of information about your account. Character stats, progress, inventory, equipment, backpacks, vaults, gift chests, and more.
 
-<img src="https://i.imgur.com/Ru19vtP.png">
+<img src="https://i.imgur.com/iQo6ELN.png">
 
 It also shows your character progress, stats, and goals.
 
@@ -149,11 +149,11 @@ It also shows your character progress, stats, and goals.
 
 Click the setup button to open the SetupTools menu.
 
-<img src="https://i.imgur.com/GAVeN9h.png">
+<img src="https://i.imgur.com/L8WX1PO.png">
 
 There are a large number of settings you can configure.
 
-<img src="https://i.imgur.com/IvwLKtm.png">
+<img src="https://i.imgur.com/YwZhQT9.png">
 
 ## Feature Requests
 
