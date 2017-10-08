@@ -145,7 +145,7 @@ Muledump displays a lot of information about your account. Character stats, prog
 
 It also shows your character progress, stats, and goals.
 
-<img src="https://i.imgur.com/KI7t5ux.png">
+<img src="https://i.imgur.com/xLaWFZu.png">
 
 Click the setup button to open the SetupTools menu.
 
