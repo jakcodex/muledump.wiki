@@ -1,12 +1,12 @@
 This guide will help you get setup with Jakcodex/Muledump for the first time.
 
 # Index
-<a href="#jakcodex-requirements">Requirements</a>
-<br><a href="#jakcodex-versions">Muledump Versions</a>
-<br><a href="#jakcodex-setup">Account Setup</a>
-<br><a href="#jakcodex-about">About Muledump</a>
+<a href="#requirements">Requirements</a>
+<br><a href="#muledump-versions">Muledump Versions</a>
+<br><a href="#account-setup">Account Setup</a>
+<br><a href="#about-muledump">About Muledump</a>
 
-# <a id="jakcodex-requirements"></a>Requirements
+# Requirements
 
 A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome. You can read more about this and other browsers at the <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page.
 
@@ -34,7 +34,7 @@ Just be aware that sometimes the CORS extension needs you to switch it off and b
 
 Hopefully in the future Deca will allow cross-origin requests to Appspot removing the need for this extension :)
 
-# <a id="jakcodex-versions"></a>Muledump Versions
+# Muledump Versions
 
 Jakcodex/Muledump is offered in two versions:
 
@@ -42,7 +42,7 @@ Jakcodex/Muledump is offered in two versions:
 
 Loads directly from Github into your browser and stores all configuration data on your computer. This version is automatically updated with new versions.
 
-<a href="#jakcodex-setup">Skip to Account Setup Instructions</a>
+<a href="#account-setup">Skip to Account Setup Instructions</a>
 
 ### [Muledump Local](https://github.com/jakcodex/muledump/releases)
 
@@ -66,7 +66,7 @@ Note: The path for the zip may vary. Check where you saved it.
 
 Open the folder (and maybe the folder inside that one) until you find muledump.html. Double click the file to open it in your browser.
 
-# <a id="jakcodex-setup"></a>Account Setup
+# Account Setup
 
 Jakcodex/Muledump is built with SetupTools to assist you in managing and configuring Muledump. 
 
@@ -130,7 +130,7 @@ If you have problems connecting to your account, the CORS Assistant will attempt
 
 <img src="https://i.imgur.com/tt21Vtd.png">
 
-# <a id="jakcodex-about"></a>About Muledump
+# About Muledump
 
 Muledump displays a lot of information about your account. Character stats, progress, inventory, equipment, backpacks, vaults, gift chests, and more.
 
