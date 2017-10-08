@@ -142,11 +142,11 @@ It also shows your character progress, stats, and goals.
 
 Click the setup button to open the SetupTools menu.
 
-<img src="https://i.imgur.com/GluGKqc.png">
+<img src="https://i.imgur.com/GAVeN9h.png">
 
 There are a large number of settings you can configure.
 
-<img src="https://i.imgur.com/OuG5j3v.png">
+<img src="https://i.imgur.com/IvwLKtm.png">
 
 ## Feature Requests
 
