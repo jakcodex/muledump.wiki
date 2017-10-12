@@ -79,6 +79,8 @@ Jakcodex/Muledump is built with SetupTools to assist you in managing and configu
 
 There is no need to edit an accounts.js file. All data is stored in your browser's local storage.
 
+If you are a Steam user and need your credentials, check out the <a href="https://github.com/jakcodex/muledump/wiki/Steam-Users-Setup-Guide">Steam Users Setup Guide</a>.
+
 #### Step 1 - Introduction
 
 <img src="https://i.imgur.com/0ihAIv3.png">
