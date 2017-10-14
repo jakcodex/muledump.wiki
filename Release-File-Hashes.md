@@ -1,3 +1,19 @@
+**File Hashes for muledump-0.8.1.zip**
+
+> SHA1:
+
+> d56f2b86a5f126e50e047983f37e7cc72165dd4d
+
+> SHA256: 
+
+> 1cfe7817d990cff2f6ccf5c279f491bb298cb305991bd52c9552e9a694b06cad
+
+> SHA512
+
+> 75ab58dd97631dc3262b323015fff87d69548807b9ed2c82ac5b877547043d8f
+
+> 04e80beef531bcbc5b700481567354f981aeb4755a23d3cdb99ef51c8fca050c
+
 **File Hashes for muledump-0.8.0.zip**
 
 > SHA1:
