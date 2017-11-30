@@ -15,7 +15,7 @@
 
 [Your IP is being rate limited by Deca. Waiting 5 minutes to retry.](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#your-ip-is-being-rate-limited-by-deca-waiting-5-minutes-to-retry)
 
-[I am getting a different error message.]()
+[I am getting a different error message.](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#i-am-getting-a-different-error-message)
 
 # Other Questions
 
