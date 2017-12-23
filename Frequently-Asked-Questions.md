@@ -51,7 +51,7 @@ Atomizer has a useful guide available [here](https://github.com/atomizer/muledum
 
 ### What is SetupTools?
 
-SetupTools is a new user interface for managing Muledump. It is a replacement to the use of an accounts.js file.
+SetupTools is a new user interface for managing Muledump which replaces the accounts.js file previously used.
 
 ### Does SetupTools require I use Muledump Online?
 
