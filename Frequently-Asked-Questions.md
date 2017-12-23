@@ -9,6 +9,10 @@
 
 [How can I setup One Click Login?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#how-can-i-setup-one-click-login)
 
+[What is SetupTools?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#what-is-setuptools)
+
+[Does SetupTools require I use Muledump Online?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#does-setuptools-require-i-use-muledump-online)
+
 # Common Problems and Error Messages
 
 [There was a problem connecting to ROTMG servers.](https://github.com/jakcodex/muledump/wiki/Frequently+Asked+Questions#there-was-a-problem-connecting-to-rotmg-servers)
@@ -44,6 +48,14 @@ Atomizer has a useful guide available [here](https://github.com/atomizer/muledum
 ### How can I setup One Click Login?
 
 Atomizer has a useful guide available [here](https://github.com/atomizer/muledump/wiki/One-click-login) to get you setup.
+
+### What is SetupTools?
+
+SetupTools is a new user interface for managing Muledump. It is a replacement to the use of an accounts.js file.
+
+### Does SetupTools require I use Muledump Online?
+
+No. It is a feature available on both Muledump Local and Muledump Online.
 
 ## Common Problems and Error Messages
 
