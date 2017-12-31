@@ -1,11 +1,13 @@
 **Note:** Windows only!
 
+One-click login enables you to access any Mule with a web account with a single click in Muledump.
+
 # Enabling One-click login
 
 * Install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/)
 * Enable One-click login in Settings Manager (click Setup > Settings)
 * Run `lib/mulelogin.au3` using AutoIt and follow the given instructions
-* Refresh Muledump, click arrows next to reload buttons
+* Refresh Muledump, click arrows next to the reload button
 * ***Never share your `muledump:` links!***
 
 ## How to remove One-click login
