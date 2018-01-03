@@ -13,7 +13,7 @@ A fork of the original Muledump by Atomizer, Jakcodex/Muledump was originally cr
 
 Check out the [Github page](https://github.com/jakcodex/muledump) to read more about Jakcodex/Muledump.
 
-If you get stuck or need assistance completing setup, join us at the Jakcodex/Muledump [Discord server](https://discord.gg/JFS5fqW).
+Join us at the Jakcodex/Muledump [Discord server](https://discord.gg/JFS5fqW) if you get stuck or need assistance completing setup.
 
 # Requirements
 
