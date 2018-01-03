@@ -13,6 +13,8 @@ A fork of the original Muledump by Atomizer, Jakcodex/Muledump was originally cr
 
 Check out the [Github page](https://github.com/jakcodex/muledump) to read more about Jakcodex/Muledump.
 
+If you get stuck or need assistance completing setup, join us at the Jakcodex/Muledump [Discord server](https://discord.gg/JFS5fqW).
+
 # Requirements
 
 A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome. You can read more about this and other browsers at the <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page.
@@ -83,7 +85,7 @@ If you are a Steam user and need your credentials, check out the <a href="https:
 
 #### Step 1 - Introduction
 
-<img src="https://i.imgur.com/0ihAIv3.png">
+<img src="https://i.imgur.com/WVzy5N5.png">
 
 If you're not already familiar with Muledump or SetupTools, check out the Overview and Introduction links. If you're been following this guide properly you can skip over Requirements here.
 
@@ -99,7 +101,7 @@ The use of an accounts.js file is no longer required in Jakcodex/Muledump.
 
 If you don't know what an accounts.js file is or do not have one, just skip this step and head over to Step 3.
 
-<img src="https://i.imgur.com/ai3cb9r.png">
+<img src="https://i.imgur.com/av6gPFj.png">
 
 To upload an accounts.js file, click "Choose File" and select your accounts.js file. 
 
@@ -109,7 +111,7 @@ Muledump Local users with an accounts.js file in their Muledump folder can click
 
 #### Step 3 - Accounts Manager
 
-<img src="https://i.imgur.com/p7J6RFg.png">
+<img src="https://i.imgur.com/1oRByoS.png">
 
 Add and review all of your accounts and click Save Accounts.
 
@@ -121,13 +123,13 @@ Jakcodex/Muledump includes a backup management system keeping backups of your Mu
 
 It is recommended you create and download a backup so you can quickly restore your Muledump experience at a later date.
 
-<img src="https://i.imgur.com/NadWJRM.png">
+<img src="https://i.imgur.com/CnYsK4x.png">
 
 Save it somewhere safe and secure. It contains all your account usernames and passwords.
 
 Automatic and manual backups are stored in your browser's local storage; however, they can accidentally be deleted.
 
-<img src="https://i.imgur.com/tXxlqdt.png">
+<img src="https://i.imgur.com/Sj4JGoK.png">
 
 #### Step 5 - Reload
 
@@ -137,28 +139,34 @@ Refresh the page and you're all set!
 
 If you have problems connecting to your account, the CORS Assistant will attempt to help you resolve the problem.
 
-<img src="https://i.imgur.com/tt21Vtd.png">
+<img src="https://i.imgur.com/MhM6RYU.png">
 
 # About Muledump
 
 Muledump displays a lot of information about your account. Character stats, progress, inventory, equipment, backpacks, vaults, gift chests, and more.
 
-<img src="https://i.imgur.com/iQo6ELN.png">
+<img src="https://i.imgur.com/7b4Hopt.png">
 
 It also shows your character progress, stats, and goals.
 
-<img src="https://i.imgur.com/xLaWFZu.png">
+<img src="https://i.imgur.com/caCp2J2.png">
+
+The options menu allows you to control what is displayed.
+
+<img src="https://i.imgur.com/LyLb6ys.png">
 
 Click the setup button to open the SetupTools menu.
 
-<img src="https://i.imgur.com/L8WX1PO.png">
+<img src="https://i.imgur.com/j3XXCxK.png">
 
 There are a large number of settings you can configure.
 
-<img src="https://i.imgur.com/YwZhQT9.png">
+<img src="https://i.imgur.com/cTPhX52.png">
+
+#### Documentation for SetupTools can be located at https://jakcodex.github.io/muledump/docs/setuptools/.
 
 ## Feature Requests
 
 Have any features you would like to see in Muledump? 
 
-You can either message [Jakisaurus](https://www.reddit.com/message/compose?to=jakisaurus&subject=Muledump%20feedback&message=) on Reddit or open a new [issue](https://github.com/jakcodex/muledump/issues) on Github if one doesn't exist already.
+Join our Discord server at https://discord.gg/JFS5fqW or open a new [issue](https://github.com/jakcodex/muledump/issues) on Github if one doesn't exist already.
