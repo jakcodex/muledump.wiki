@@ -63,6 +63,14 @@ No. It is a feature available on both Muledump Local and Muledump Online.
 
 This answer applies primarily to Chrome users.
 
+#### New Answer
+
+We're now beta testing a new CORS extension! It offers many improvements to stability and user experience.
+
+Check out [Jakcodex/Muledump CORS Adapter](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter) in the Wiki to read about upgrading.
+
+#### Old Answer
+
 First, have you checked that your CORS extension is configured properly? See [Requirements](https://github.com/jakcodex/muledump/wiki/Installation-and-Setup#requirements) at the Installation and Setup Guide to double check.
 
 Next, the extension can be a pain sometimes. Try turning it off and back on. If that doesn't work, try removing the Intercepted URL and adding it back in the settings.
