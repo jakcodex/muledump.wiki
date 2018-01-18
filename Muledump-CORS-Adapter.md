@@ -4,6 +4,8 @@ If you've used Jakcodex/Muledump then chances are you are quite aware of how ann
 
 In an effort to address this issue, we have published a new Chrome browser extension. The extension is a fork of the original with numerous bug fixes and enhancements. It is built to work specifically with resources needed by Jakcodex projects. It comes preconfigured and requires no user interaction to operate.
 
+Source code can be found at https://github.com/jakcodex/muledump-cors-adapter.
+
 ### Status: Beta
 
 Notice: This plugin is in beta testing presently. 
