@@ -10,7 +10,7 @@ Source code can be found at https://github.com/jakcodex/muledump-cors-adapter.
 
 Notice: This plugin is in beta testing presently. 
 
-If you experience any issues please let us know! Our Discord link is https://discord.gg/JFS5fqW.
+Please leave your feedback on our Discord server at https://discord.gg/JFS5fqW.
 
 ### [Existing User Upgrade Instructions](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter#upgrade-instructions)
 
