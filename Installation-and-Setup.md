@@ -21,25 +21,11 @@ A browser extension is presently required to enable your browser to communicate 
 
 #### Step 1 - Install Extension
 
-You must install the [Allow-Control-Allow-Origin: *](https://chrome.google.com/webstore/detail/allow-control-allow-origi/nlfbmbojpeacfghkpbjhddihlkkiljbi) extension first. 
+You must install the [Jakcodex/Muledump CORS Adapter](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd) extension first. 
 
-#### Step 2 - Configure Extension
+#### Step 2 - That's it!
 
-Once installed a "CORS" icon will show up in the upper right corner of your browser. 
-
-Open the CORS menu and remove the default Intercepted URLs list. Then add: `https://realmofthemadgodhrd.appspot.com/*`
-
-It should look like this:
-
-<div style="margin: 10px; border: 2px solid #000000; padding: 10px;">
-    <img src="https://i.imgur.com/IzO1jHn.png">
-</div>
-
-Failure to properly configure the CORS extension can cause issues browsing other websites.
-
-#### Step 3 - That's it!
-
-Just be aware that sometimes the CORS extension needs you to switch it off and back on again to start working.
+No configuration is required for this extension.
 
 Hopefully in the future Deca will allow cross-origin requests to Appspot removing the need for this extension :)
 
@@ -61,7 +47,7 @@ Download and installed on your computer. Update only when you want to.
 
 You can download the latest release from [https://github.com/jakcodex/muledump/releases](https://github.com/jakcodex/muledump/releases). Save it somewhere safe.
 
-<img src="https://i.imgur.com/GtXBm3R.png">
+<img src="https://i.imgur.com/0YaK9Cc.png">
 
 #### Step 2 - Extract Muledump from Zip
 
