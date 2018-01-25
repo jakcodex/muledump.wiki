@@ -6,11 +6,9 @@ In an effort to address this issue, we have published a new Chrome browser exten
 
 Source code can be found at https://github.com/jakcodex/muledump-cors-adapter.
 
-### Status: Beta
+### Support
 
-Notice: This plugin is in beta testing presently. 
-
-Please leave your feedback on our Discord server at https://discord.gg/JFS5fqW.
+You can join us on our Discord server at https://discord.gg/JFS5fqW for help and to leave feedback.
 
 ### [Existing User Upgrade Instructions](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter#upgrade-instructions)
 
