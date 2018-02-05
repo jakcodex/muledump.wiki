@@ -63,8 +63,6 @@ No. It is a feature available on both Muledump Local and Muledump Online.
 
 This answer applies primarily to Chrome users.
 
-#### New Answer
-
 We've released our very own new CORS extension! It offers many improvements to stability and user experience.
 
 Check out [Jakcodex/Muledump CORS Adapter](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter) in the Wiki to read about upgrading.
