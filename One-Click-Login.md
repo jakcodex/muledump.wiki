@@ -6,15 +6,11 @@ One-click login enables you to access any Mule with a web account with a single 
 
 * Install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/)
 * Enable One-click login in Settings Manager (click Setup > Settings)
-* Run `lib/mulelogin.au3` using AutoIt and follow the given instructions
+* Run [lib/mulelogin.au3](https://jakcodex.github.io/muledump/lib/mulelogin.au3) using AutoIt and follow the given instructions
 * Refresh Muledump, click arrows next to the reload button
 * ***Never share your `muledump:` links!***
 
 ## How to remove One-click login
-
-If it has not been run and installed, just delete `mulelogin.au3`. No harm done.
-
-If already installed:
 
 * Disable One-click login in Settings Manager (click Setup > Settings)
 * Run `lib/mulelogin.au3`, select "uninstall"
