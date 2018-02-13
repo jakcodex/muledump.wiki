@@ -39,15 +39,15 @@ Yes you can, but it requires some advanced actions. The [Steam Users Setup Guide
 
 ### Can I use Muledump with my Kabam Account?
 
-Atomizer has a useful guide available [here](https://github.com/atomizer/muledump/wiki/Kabam-tutorial) for getting your Kabam credentials.
+Check out the [Kabam Users Setup Guide](https://github.com/jakcodex/muledump/wiki/Kabam-Users-Setup-Guide) to obtain your Kabam credentials.
 
 ### Can I use Muledump with my Kongregate Account?
 
-Atomizer has a useful guide available [here](https://github.com/atomizer/muledump/wiki/Kongregate-tutorial) for getting your Kongregate credentials.
+Check out the [Kongregate Users Setup Guide](https://github.com/jakcodex/muledump/wiki/Kongregate-Users-Setup-Guide) to obtain your Kongregate credentials.
 
 ### How can I setup One Click Login?
 
-Atomizer has a useful guide available [here](https://github.com/atomizer/muledump/wiki/One-click-login) to get you setup.
+Check out the [One Click Login](https://github.com/jakcodex/muledump/wiki/One-Click-Login) wiki page for more information.
 
 ### What is SetupTools?
 
@@ -69,7 +69,7 @@ Check out [Jakcodex/Muledump CORS Adapter](https://github.com/jakcodex/muledump/
 
 ### Your IP is being rate limited by Deca. Waiting 5 minutes to retry.
 
-Deca restricts requests to ROTMG servers to a rate of 40 requests per 5 minutes. 
+Deca restricts requests to ROTMG servers and temporarily blocks you if you exceed the rate limit.
 
 If you exceed this rate and get this error, you must not attempt to load your account for the full five minutes. This includes both Muledump and the game client.
 
