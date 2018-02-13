@@ -1,4 +1,4 @@
-##### [Frequently Asked Questions](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions)
+**[Frequently Asked Questions](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions)**
 
 **Setup Guides**  
 [Installation and Setup Guide](https://github.com/jakcodex/muledump/wiki/Installation-and-Setup)  
