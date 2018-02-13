@@ -1,5 +1,4 @@
-[Home](https://github.com/jakcodex/muledump/wiki)  
-[Frequently Asked Questions](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions)
+#### [Frequently Asked Questions](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions)
 
 **Setup Guides**  
 [Installation and Setup Guide](https://github.com/jakcodex/muledump/wiki/Installation-and-Setup)  
@@ -12,6 +11,7 @@
 [Rate Limiting](https://github.com/jakcodex/muledump/wiki/Rate-Limiting)  
 
 **Other**  
+[Home](https://github.com/jakcodex/muledump/wiki)  
 [Muledump CORS Adapter](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter)  
 [Muledump Preview](https://github.com/jakcodex/muledump/wiki/Muledump-Preview)  
 [Contributing](https://github.com/jakcodex/muledump/wiki/Contributing)  
