@@ -15,10 +15,16 @@ One-click login enables you to access any Mule with a web account with a single 
 * Disable One-click login in Settings Manager (click Setup > Settings)
 * Run `lib/mulelogin.au3`, select "uninstall"
 
-## If problems arise in the form of "admin privileges" 
+## Errors mentioning "admin privileges" 
 
 * If you are an admin to start with, find autoit3.exe 
 * Right click it, then run as admin.
 * You can then find your muledump.au3 and install it.
+
+## Errors mentioning "Error opening the file"
+
+* Open your mulelogin.au3 file
+* Add to a new line at the top: `#RequireAdmin`
+* Run the script
 
 Credit to [Atomizer/Muledump](https://github.com/atomizer/muledump/wiki/One-click-login)
