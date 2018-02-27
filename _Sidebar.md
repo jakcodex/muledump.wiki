@@ -8,6 +8,7 @@
 [One Click Login](https://github.com/jakcodex/muledump/wiki/One-Click-Login)  
 
 **Help**  
+[Gift Chests Bug](https://github.com/jakcodex/muledump/wiki/Gift-Chests-Bug)  
 [Rate Limiting](https://github.com/jakcodex/muledump/wiki/Rate-Limiting)  
 
 **Other**  
