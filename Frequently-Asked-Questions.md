@@ -21,9 +21,11 @@
 
 [I am getting a different error message.](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#i-am-getting-a-different-error-message)
 
-# Other Questions
+# Other Questions and Issues
 
 [Does Muledump logins count towards my daily calendar?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#does-muledump-logins-count-towards-my-daily-calendar)
+
+[My lifetime gold purchased value is wrong!](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#my-lifetime-gold-purchased-value-is-wrong)
 
 ***
 
@@ -79,8 +81,12 @@ If this is happening to you frequently, check that your setting for "Account Loa
 
 If you get an error other than the two listed above, then you are encountering a problem on Deca's side. Please report errors like this to the [Support Discord](https://discord.gg/JFS5fqW). Thank you.
 
-## Other Questions
+## Other Questions and Issues
 
 ### Does Muledump logins count towards my daily calendar?
 
 Yes! Using Muledump to access your account counts towards the daily calendar. Just be sure to actually claim your items before it resets at the end of the month.
+
+### My lifetime gold purchased value is wrong!
+
+Some users may receive inaccurate data supplied by Deca for this number. Sorry, but this isn't something we can fix.
