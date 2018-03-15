@@ -1,4 +1,4 @@
-**Note:** Windows only! Sorry Steam users, this feature is not supported.
+**Note:** Windows only! Sorry non-email users, this feature is not supported.
 
 One-click login enables you to access any Mule with a web account with a single click in Muledump.
 
