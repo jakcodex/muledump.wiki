@@ -27,6 +27,8 @@
 
 [My lifetime gold purchased value is wrong!](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#my-lifetime-gold-purchased-value-is-wrong)
 
+[How do I use the Realmeye menus?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#how-do-i-use-the-realmeye-menus)
+
 ***
 
 ## Setup and Usage
