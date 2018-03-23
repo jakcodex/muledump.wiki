@@ -90,3 +90,11 @@ Yes! Using Muledump to access your account counts towards the daily calendar. Ju
 ### My lifetime gold purchased value is wrong!
 
 Some users may receive inaccurate data supplied by Deca for this number. Sorry, but this isn't something we can fix.
+
+Note: This info was removed in Muledump v9.2 due to the issues described here.
+
+### How do I use the Realmeye menus?
+
+Ctrl+Click on a single item to open a menu to go to the wiki or trading pages for the item. Some items do not have wiki entries.
+
+Ctrl+Click on two items to open a menu to go to the trading pages for the items. If one or both items is unavailable for trade the menu will not open.
