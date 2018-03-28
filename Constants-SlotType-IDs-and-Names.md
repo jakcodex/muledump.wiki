@@ -14,7 +14,7 @@ SlotType ID - Name - Additional Identification
 10 - potions soulbound - (tier -1, bagtype 5)
 10 - skins - (tier -1, bagtype 8, fp > 200, soulbound)
 10 - keys - (tier -1, bagtype 8, fp 200, soulbound)
-10 - dyes/cloths - (tier -1, bagtype 8, fb 0, soulbound)
+10 - dyes/cloths - (tier -1, bagtype 8, fp 0, soulbound)
 10 - inc - (tier -1, bagtype 8, not soulbound)
 10 - greater/minor hpmp - (tier -1, bagtype 0)
 10 - hpmp - (tier 1, bagtype 0)
