@@ -29,6 +29,8 @@
 
 [How do I use the Realmeye menus?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#how-do-i-use-the-realmeye-menus)
 
+[The accounts in Account Manager keep getting changed!](#the-accounts-in-account-manager-keep-getting-changed)
+
 ***
 
 ## Setup and Usage
@@ -100,3 +102,7 @@ Note: This info was removed in Muledump v9.2 due to the issues described here.
 Ctrl+Click on a single item to open a menu to go to the wiki or trading pages for the item. Some items do not have wiki entries.
 
 Ctrl+Click on two items to open a menu to go to the trading pages for the items. If one or both items is unavailable for trade the menu will not open.
+
+### The accounts in Account Manager keep getting changed!
+
+Do you use a password manager? Make sure it isn't interfering, and consider turning it off for Muledump.
