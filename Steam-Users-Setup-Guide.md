@@ -56,3 +56,5 @@ Copy the Steamworks GUID (e.g. steamworks:90378497777344) and the Secret (e.g. c
 If you haven't yet started Muledump setup, then start at the top of <a href="https://github.com/jakcodex/muledump/wiki/Installation-and-Setup">Installation and Setup</a> to get going.
 
 If you are ready to input account data, jump to <a href="https://github.com/jakcodex/muledump/wiki/Installation-and-Setup#account-setup">Muledump Account Setup</a>.
+
+Once finished you can uninstall Fiddler if desired.
