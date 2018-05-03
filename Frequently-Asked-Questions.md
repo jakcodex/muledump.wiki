@@ -31,6 +31,8 @@
 
 [How do I use the Realmeye menus?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#how-do-i-use-the-realmeye-menus)
 
+[When does Muledump update the game items (renders) data?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#when-does-muledump-update-the-game-items-renders-data)
+
 ***
 
 ## Setup and Usage
@@ -106,3 +108,11 @@ Note: This info was removed in Muledump v9.2 due to the issues described here.
 Ctrl+Click on a single item to open a menu to go to the wiki or trading pages for the item. Some items do not have wiki entries.
 
 Ctrl+Click on two items to open a menu to go to the trading pages for the items. If one or both items is unavailable for trade the menu will not open.
+
+### When does Muledump update the game items (renders) data?
+
+Our policy is to wait at least 24 hours before releasing updated renders just in case there are any bugs. 
+
+Official renders updates are based on approved updates published by tuvior. These files are available immediately after client updates in this [Github Gist](https://gist.github.com/tuvior/031f22cf1de21f754a47e7b662f50002). You can update from here if you wish to obtain them faster than Muledump's release cycle.
+
+Please note that not all game updates include changes to renders. In this case, no renders update will be published.
