@@ -36,4 +36,4 @@ Items can be permanently hidden from display.
 
 #### See [Totals Management][TM] for a full feature reference for information on usage and custom configurations.
 
-[TM]: https://jakcodex.github.io/muledump/docs/muledump/totals-settings
+[TM]: https://jakcodex.github.io/muledump/docs/muledump/totals-manager
