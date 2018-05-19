@@ -34,6 +34,6 @@ Account Filter when active displays items in Totals only from select mules.
 
 Items can be permanently hidden from display.
 
-#### See [Totals Management][TM] for a full feature reference providing information on usage and custom configurations.
+#### See [Totals Management][TM] for a full feature reference for information on usage and custom configurations.
 
 [TM]: https://jakcodex.github.io/muledump/docs/muledump/totals-settings
