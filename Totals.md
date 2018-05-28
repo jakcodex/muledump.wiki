@@ -4,9 +4,9 @@ Muledump's primary purpose is inventory management. Totals provides you an inven
 
 ## Requirements
 
-In order to use all the features in Muledump Totals you must be using Muledump SetupTools instead of an accounts.js file. If you use an accounts.js file you will be limited in some of the available features.
+If you use an accounts.js file you will be limited in some of the available features. In order to use all the features in Muledump Totals you must be using Muledump without an accounts.js file.
 
-If you want to convert to SetupTools you can accomplish this by clicking the Setup button at the top of Muledump.
+If you want to convert to this format you can accomplish this by clicking the Setup button at the top of Muledump.
 
 ## Default Mode
 
@@ -22,17 +22,12 @@ All items on mules enabled in the display filter will be counted and displayed. 
 
 Both modes support numerous features.
 
-Filter display of items based on feed power, fame bonus, or ut/st/soulbound status.
-
-Sort items with standard, alphabetical, fame bonus (high to low), feed power (high to low), or custom options.
-
-A wide range of filters for each item group in the game (weapons, abilities, rings, keys, skins, pet food, etc) is offered. 
-
-Item groups can be sorted into a custom order.
-
-Account Filter when active displays items in Totals only from select mules.
-
-Items can be permanently hidden from display.
+1. Filter display of items based on feed power, fame bonus, or ut/st/soulbound status.  
+1. Sort items with standard, alphabetical, fame bonus (high to low), feed power (high to low), or custom modes.  
+1. Item groups and items within a group can be sorted into a custom order.  
+1. A wide range of filters for each item group in the game (weapons, abilities, rings, keys, skins, pet food, etc) are available.
+1. Account Filter when active displays items in Totals only from selected mules.  
+1. Individual items can be permanently hidden from display if you wish to disable them in Totals.
 
 #### See [Totals Management][TM] for a full feature reference for information on usage and custom configurations.
 
