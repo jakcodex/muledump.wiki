@@ -8,15 +8,17 @@ In an effort to address this issue, we have published a new Chrome browser exten
 
 Source code can be found at https://github.com/jakcodex/muledump-cors-adapter.
 
+### [New User Installation Instructions](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter#installation-instructions)
+
+### [Existing User Upgrade Instructions](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter#upgrade-instructions)
+
 ### Support
 
 You can join us on our Discord server at https://discord.gg/JFS5fqW for help and to leave feedback.
 
-### [Existing User Upgrade Instructions](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter#upgrade-instructions)
-
-### [New User Installation Instructions](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter#installation-instructions)
-
 ##  Upgrade Instructions
+
+If you've already installed the Muledump CORS Adapter then you're all set! It updates automatically.
 
 If you are a user who is looking to upgrade to the new extension first you must uninstall the previous extension.
 
