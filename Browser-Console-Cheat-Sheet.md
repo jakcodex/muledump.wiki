@@ -121,3 +121,13 @@ setuptools.data.config.accountsPerPage = 10000;
 //  save the changes
 setuptools.app.config.save();
 ```
+
+### Data Compression
+
+Requires SnappyJS dependency (not planned until 9.4).
+
+```js
+var buffer = sodium.from_string((sodium.to_base64(localStorage.getItem('key'))));
+var compressed = SnappyJS.compress(buffer);
+var decompressed = SnappyJS.uncompress(compressed);
+var string = sodium.to_string(sodium.from_base64(sodium.to_string(decompressed)));
