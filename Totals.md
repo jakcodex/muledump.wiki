@@ -12,7 +12,7 @@ If you want to convert to this format you can accomplish this by clicking the Se
 
 Traditionally, Muledump Totals only displays items that are displayed on-screen for your mules. 
 
-You can display equipment, character inventory, backpacks, vaults, gift chests, or any combination.
+You can display equipment, character inventory, backpacks, vaults, gift chests, or any combination. You can change this through the Options menu.
 
 ## Global Mode
 
@@ -22,7 +22,7 @@ All items on mules enabled in the display filter will be counted and displayed. 
 
 Both modes support numerous features.
 
-1. Filter display of items based on feed power, fame bonus, or ut/st/soulbound status.  
+1. Filter display of items based on feed power, fame bonus, or ut/st/soulbound/tradeable status.  
 1. Sort items with standard, alphabetical, fame bonus (high to low), feed power (high to low), or custom modes.  
 1. Item groups and items within a group can be sorted into a custom order.  
 1. A wide range of filters for each item group in the game (weapons, abilities, rings, keys, skins, pet food, etc) are available.
