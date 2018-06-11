@@ -14,5 +14,5 @@
 **Other**  
 [Home](https://github.com/jakcodex/muledump/wiki)  
 [Muledump CORS Adapter](https://github.com/jakcodex/muledump/wiki/Muledump-CORS-Adapter)  
-[Muledump Preview](https://github.com/jakcodex/muledump/wiki/Muledump-Preview)  
-[Contributing](https://github.com/jakcodex/muledump/wiki/Contributing)  
+[Muledump Preview](https://github.com/jakcodex/muledump/wiki/Muledump-Preview)   
+[Contributors](https://github.com/jakcodex/muledump/wiki/Contributors)  
