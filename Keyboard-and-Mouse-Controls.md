@@ -5,6 +5,7 @@ Available Keyboard and Mouse Controls
    <li>Ctrl+Click a mule to disable it from Totals</li>
    <li>Right Click a mule to access its Mule Menu</li>
    <li>Click a mule header to access its account display options</li>
+   <li>Ctrl+Shift+Click a character or the character table to generate an image</li>
 </ol>
 <ol>
     <strong class="info">Totals Controls</strong>
