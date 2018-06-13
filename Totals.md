@@ -27,6 +27,7 @@ Both modes support numerous features.
 1. Item groups and items within a group can be sorted into a custom order.  
 1. A wide range of filters for each item group in the game (weapons, abilities, rings, keys, skins, pet food, etc) are available.
 1. Account Filter when active displays items in Totals only from selected mules.  
+1. Disabled Account Filter when active hides items in Totals from selected mules.  
 1. Individual items can be permanently hidden from display if you wish to disable them in Totals.
 
 #### See [Totals Management][TM] for a full feature reference for information on usage and custom configurations.
