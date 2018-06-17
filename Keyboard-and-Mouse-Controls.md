@@ -1,7 +1,7 @@
 Available Keyboard and Mouse Controls
 <ol>
     <strong class="info">Mule Controls</strong>
-    <li>Shift+Click a mule to add or remove it from the <a href="' + setuptools.config.url + '/docs/muledump/totals-manager#account-filter-members" target="_blank">Account Filter</a></li>
+    <li>Shift+Click a mule to add or remove it from the <a href="https://jakcodex.github.io/muledump/docs/muledump/totals-manager#account-filter-members" target="_blank">Account Filter</a></li>
     <li>Ctrl+Click a mule to disable it from Totals</li>
     <li>Right Click a mule to access its Mule Menu</li>
     <li>Click a mule header to access its account display options</li>
@@ -10,13 +10,13 @@ Available Keyboard and Mouse Controls
 <ol> 
     <strong class="info">Totals Controls</strong>
     <li>Click an item to select only accounts containing the item</li>
-    <li>Shift+Click an item to add it to the <a href="' + setuptools.config.url + '/docs/muledump/totals-manager#permanently-hidden-items" target="_blank">Hidden Items Filter</a></li>
+    <li>Shift+Click an item to add it to the <a href="https://jakcodex.github.io/muledump/docs/muledump/totals-manager#permanently-hidden-items" target="_blank">Hidden Items Filter</a></li>
     <li>Ctrl+Shift+Click the totals panel to generate an image</li>
 </ol>
 <ol> 
     <strong class="info">Totals Settings Manager Controls</strong> 
     <li>Shift+Click items to enable or disable them in all sections</li>
-    <li>Click and Drag items to sort them in <a href="' + setuptools.config.url + '/docs/muledump/totals-manager#item-group-sorting" target="_blank">Item Group Sorting</a> section</li>
+    <li>Click and Drag items to sort them in <a href="https://jakcodex.github.io/muledump/docs/muledump/totals-manager#item-group-sorting" target="_blank">Item Group Sorting</a> section</li>
     <li>Double Click items to access the subsorting menu in Item Group Sorting section</li>
     <li>Click the &#9898;&#9898;&#9898; to expand or collapse sections</li>
 </ol>
