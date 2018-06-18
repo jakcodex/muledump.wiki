@@ -7,9 +7,11 @@
 [Steam Users](https://github.com/jakcodex/muledump/wiki/Steam-Users-Setup-Guide)  
 [One Click Login](https://github.com/jakcodex/muledump/wiki/One-Click-Login)  
 
-**Help**  
+**Help and Info**  
 [Gift Chests Bug](https://github.com/jakcodex/muledump/wiki/Gift-Chests-Bug)  
+[Keyboard and Mouse Controls](https://github.com/jakcodex/muledump/wiki/Keyboard-and-Mouse-Controls)  
 [Rate Limiting](https://github.com/jakcodex/muledump/wiki/Rate-Limiting)  
+[Totals](https://github.com/jakcodex/muledump/wiki/Totals)  
 
 **Other**  
 [Home](https://github.com/jakcodex/muledump/wiki)  
