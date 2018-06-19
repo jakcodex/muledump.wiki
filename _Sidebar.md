@@ -11,7 +11,7 @@
 [Gift Chests Bug](https://github.com/jakcodex/muledump/wiki/Gift-Chests-Bug)  
 [Keyboard and Mouse Controls](https://github.com/jakcodex/muledump/wiki/Keyboard-and-Mouse-Controls)  
 [Rate Limiting](https://github.com/jakcodex/muledump/wiki/Rate-Limiting)  
-[Totals](https://github.com/jakcodex/muledump/wiki/Totals)  
+[Totals Overview](https://github.com/jakcodex/muledump/wiki/Totals)  
 
 **Other**  
 [Home](https://github.com/jakcodex/muledump/wiki)  
