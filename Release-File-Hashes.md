@@ -1,3 +1,27 @@
+**File Hashes for muledump-9.3.0.zip**
+
+**SHA1**  
+> 4772919db06b51d7a8ccc55d3e03c709467f0064
+
+**SHA256**  
+> bc87100df6d93d1b5f726bc539115c9f40b6ea27dae844841a5535c7ea62c725
+
+**SHA512**  
+> c76a74a9c21708a5e7f0d71cd504bfc019ef1fae71878eccb752fd8abe0c6c6  
+> a6222f5b5cb9db44ee04fc63b5635d53614deefaa3702278ec5eb0e3c0e5ff3b5
+
+**File Hashes for muledump-9.2.0.zip**
+
+**SHA1**  
+> 48415893b71ee0e6a4c5180334bd33be50e829e9
+
+**SHA256**  
+> 8b6d1fe7180748296595de93b5cf45d51d068000cc439f7d6a028aaf2013b351
+
+**SHA512**  
+> ebe97a10be2a9d3bc153e1e266e67c436503bce12abd3f9c822bb2e7b5acd3da  
+> a597ba81b12a076db858f59652265af1d071910e22fb87aff769b3d117c2ce50
+
 **File Hashes for muledump-9.1.0.zip**
 
 **SHA1**  
