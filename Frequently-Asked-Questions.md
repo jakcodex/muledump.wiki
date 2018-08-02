@@ -13,6 +13,8 @@
 
 [Does SetupTools require I use Muledump Online?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#does-setuptools-require-i-use-muledump-online)
 
+[How do I change advanced settings when using an accounts.js file?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#how-do-i-change-advanced-settings-when-using-an-accountsjs-file)
+
 # Common Problems and Error Messages
 
 [There was a problem connecting to ROTMG servers.](https://github.com/jakcodex/muledump/wiki/Frequently+Asked+Questions#there-was-a-problem-connecting-to-rotmg-servers)
@@ -64,6 +66,10 @@ SetupTools is a new user interface for managing Muledump which replaces the acco
 ### Does SetupTools require I use Muledump Online?
 
 No. It is a feature available on both Muledump Local and Muledump Online.
+
+### How do I change advanced settings when using an accounts.js file?
+
+The short answer is that this is not supported. A technical way to doing this can be found [here](https://github.com/jakcodex/muledump/wiki/Accounts.js-Users-and-SetupTools-Settings) however.
 
 ## Common Problems and Error Messages
 
