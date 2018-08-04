@@ -1,3 +1,5 @@
+Valid as of Jakcodex/Muledump v9.4.0.
+
 One common use case for Muledump is at a shared computer. Typically this involves utilizing the legacy accounts.js system to keep account configurations separate between users.
 
 SetupTools is the program utilized within Muledump to store settings and configuration. It stores configuration data along with account information directly in the browser. This is not suitable to a computer intending to switch between accounts.js files.
