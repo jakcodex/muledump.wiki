@@ -8,9 +8,11 @@
 [One Click Login](https://github.com/jakcodex/muledump/wiki/One-Click-Login)  
 
 **Help and Info**  
+[Accounts.js and Settings](https://github.com/jakcodex/muledump/wiki/Accounts.js-Users-and-SetupTools-Settings)  
 [Gift Chests Bug](https://github.com/jakcodex/muledump/wiki/Gift-Chests-Bug)  
 [Keyboard and Mouse Controls](https://github.com/jakcodex/muledump/wiki/Keyboard-and-Mouse-Controls)  
 [Rate Limiting](https://github.com/jakcodex/muledump/wiki/Rate-Limiting)  
+[Storage Compression](https://github.com/jakcodex/muledump/wiki/Storage-Compression)  
 [Totals Overview](https://github.com/jakcodex/muledump/wiki/Totals)  
 
 **Other**  
