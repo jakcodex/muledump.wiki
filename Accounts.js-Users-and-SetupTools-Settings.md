@@ -78,7 +78,6 @@ userConfiguration.muledump.totals.configSets = {
     "active": "My set name",
     "favorites": ["My set name", "Separate list"],  //  you should add each named config below to this list
     "settings": {
-        //  each configSet will be a copy of this entire whole section vvvv
         "My set name": {
             "totalsGlobal": false,
             "nonsbfilter": true,
