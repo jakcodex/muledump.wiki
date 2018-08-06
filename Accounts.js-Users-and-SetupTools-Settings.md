@@ -12,7 +12,7 @@ As of Jakcodex/Muledump v9.4 it is now possible to set new configuration values 
 
 ## Warning: You can break Muledump if you put incorrect values into these settings.
 
-See [lib/user-config.js](https://github.com/jakcodex/muledump/tree/master/lib/user-config.js) for the base information. To use this feature copy the contents of this file to the bottom of your accounts.js file. Editing user-config.js itself won't do anything.
+See [user-config.js](https://github.com/jakcodex/muledump/tree/master/user-config.js) for the base information. To use this feature copy the contents of this file to the bottom of your accounts.js file. Editing user-config.js itself won't do anything.
 
 ### SetupTools Client Configuration Example
 A common request is how to change the gift chests width. To change this setting you would look for the line containing: 
