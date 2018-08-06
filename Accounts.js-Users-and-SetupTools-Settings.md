@@ -27,7 +27,7 @@ Remove the "//" to enable the setting. The default value is '0' which means auto
     "giftChestWidth": 5,
 ```
 
-Here's a full example with extra settings:
+Here's what your configuration might look like:
 
 ```js
 userConfiguration.config = {
