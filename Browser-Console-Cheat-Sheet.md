@@ -131,3 +131,14 @@ var buffer = sodium.from_string((sodium.to_base64(localStorage.getItem('key'))))
 var compressed = SnappyJS.compress(buffer);
 var decompressed = SnappyJS.uncompress(compressed);
 var string = sodium.to_string(sodium.from_base64(sodium.to_string(decompressed)));
+```
+
+### Get Item Group Members
+
+Get all items in a particular item group (e.g. virtualSlotType or vst). In this example we'll use vst 50000, the uncategorized group.
+
+```js
+var members = Object.filter(items, function(itemid, item) {
+    if ( item[setuptools.config.vstIndex] === 50000 ) return true;
+});
+```
