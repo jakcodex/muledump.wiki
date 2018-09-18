@@ -14,8 +14,8 @@ You can join us on our Discord server at https://discord.gg/JFS5fqW for help and
 
 ##  Installation Instructions
 
-1. Chrome users go to [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd) in the Chrome Web Store.  
-1. Firefox users go to [Jakcodex/Muledump CORS Adapter for Firefox](https://addons.mozilla.org/en-US/firefox/addon/muledump-cors-adapter-firefox/) in the Firefox Add-ons  
+1. Chrome users go to [Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd) in the Chrome Web Store.  
+1. Firefox users go to [Muledump CORS Adapter for Firefox](https://addons.mozilla.org/en-US/firefox/addon/muledump-cors-adapter-firefox/) in the Firefox Add-ons.  
 1. Click 'Add to Chrome' or 'Add to Firefox'
 1. All done!
 
