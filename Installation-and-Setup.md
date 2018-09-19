@@ -17,11 +17,15 @@ Join us at the Jakcodex/Muledump [Discord server](https://discord.gg/JFS5fqW) if
 
 # Requirements
 
-A browser extension is presently required to enable your browser to communicate with Deca servers. This guide assumes you are using Chrome. You can read more about this and other browsers at the <a href="https://jakcodex.github.io/muledump/REQUIREMENTS">Requirements</a> page.
+Jakcodex/Muledump is officially supported on Chrome, Firefox, and Opera. IE and Edge are not compatible.
 
 #### Step 1 - Install Extension
 
-You must install the [Jakcodex/Muledump CORS Adapter](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd) extension first. 
+1. Chrome Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
+1. Firefox Addon: [Jakcodex/Muledump CORS Adapter for Firefox](https://addons.mozilla.org/en-US/firefox/addon/muledump-cors-adapter/)
+1. Opera requires two extensions:  
+   1. Opera Extension: [Download Chrome Extensions](https://addons.opera.com/en/extensions/details/download-chrome-extension-9/?display=en)
+   1. Chrome Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
 
 #### Step 2 - That's it!
 
