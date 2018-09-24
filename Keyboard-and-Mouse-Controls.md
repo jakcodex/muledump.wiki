@@ -35,3 +35,7 @@ Available Keyboard and Mouse Controls
     <li>Ctrl+Click a single item to access its Realmeye Menu</li>
     <li>Ctrl+Click two items to access the Realmeye Trading Menu</li>
 </ol>
+
+### Notice for Mac Users
+
+If you're using a Mac then you should go to Setup > Advanced and change Key Bindings to Mac OS. This will replace the Ctrl key with the Command key in all above hotkeys.
