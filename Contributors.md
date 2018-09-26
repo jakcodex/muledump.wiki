@@ -42,7 +42,6 @@ Affa
 Aroundlord  
 ConsoleMC  
 Crystal Meth  
-Lovens  
 Meteordash  
 Spruudel  
 Wawawa
@@ -51,8 +50,9 @@ Wawawa
 ### Milk II
 
 ```
-Chief
-Lucy
+Chief  
+Lovens  
+Lucy  
 Xythium
 ```
 
