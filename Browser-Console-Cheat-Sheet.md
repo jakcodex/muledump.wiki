@@ -142,3 +142,55 @@ var members = Object.filter(items, function(itemid, item) {
     if ( item[setuptools.config.vstIndex] === 50000 ) return true;
 });
 ```
+
+### Verify SetupTools Settings Manager Options
+
+Open the Settings Manager before running this code. It verifies that all settings exist, are named properly, and that the select menu name matches.
+
+```js
+found = [];
+unknown = [];
+missing = [];
+malformed = [];
+mismatch = [];
+exempt = {
+	both: ['encryption', 'mqBGTimeout', 'mqConcurrent', 'mqDisplayIgn', 'mqKeepHistory', 'muleloginCopyLinks', 'pagesearchMode', 'recordConsoleTtl', 'tooltip', 'vaultbuilderAccountViewLimit', 'wbTotals', 'group'],
+	local: ['alertNewVersion', 'ga', 'gaErrors', 'gaOptions', 'gaPing', 'gaTotals'],
+	online: []
+};
+$('div.setuptools.app.config.settings').each(function() {
+	
+	if ( typeof $(this).find('div').attr('id') !== 'string' ) {
+		malformed.push($(this).find('div').text());
+		return;
+	}
+	
+	var matches = $(this).find('div').attr('id').match(/^settings-(.*)$/i);
+	if ( typeof setuptools.data.config[matches[1]] !== 'undefined' ) {
+		
+		found.push(matches[1]);
+		if ( $(this).find('select').attr('name') !== matches[1] ) mismatch.push(matches[1]);
+		
+	} else {
+		unknown.push(matches[1]);
+	}
+	
+});
+
+Object.keys(setuptools.data.config).forEach(function(key) {
+	if ( 
+		found.indexOf(key) === -1 && 
+		exempt.both.indexOf(key) === -1 &&
+		(setuptools.state.hosted === true && exempt.online.indexOf(key) === -1) &&
+		(setuptools.state.hosted === false && exempt.local.indexOf(key) === -1)
+	) missing.push(key);
+});
+
+console.log(' \
+Report: \n\n \
++ Missing: ' + missing + ' \n\n \
++ Unknown: ' + unknown + ' \n\n \
++ Malformed: ' + malformed + ' \n\n \
++ Mismatched: ' + mismatch + ' \n \
+');
+```
