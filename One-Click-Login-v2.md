@@ -17,12 +17,12 @@ Supported modes are Browser and Flash Projector. You can create custom profiles 
 
 ### Run the One Click Login installer
 
-1. Muledump Local: The file is located at `/lib/mulelogin.au3` in the Muledump folder  
-1. Muledump Online: You can download the latest file [here](https://raw.githubusercontent.com/jakcodex/muledump/master/lib/mulelogin.au3)
+1. **Muledump Local** - The file is located at `/lib/mulelogin.au3` in the Muledump folder.  
+1. **Muledump Online** - You can download the latest file from Github [here](https://raw.githubusercontent.com/jakcodex/muledump/master/lib/mulelogin.au3).
 
 ### Enable One Click Login in Muledump
 
-1. Click "Setup" > One Click Login > Set "One Click Login Enabled" to "Yes"
+1. Click **Setup** > **One Click Login** > Change **One Click Login Enabled** to `Yes`
       
    Example  
    ![One Click Login Manager](https://i.imgur.com/lbsFldy.png)
@@ -38,11 +38,11 @@ You can stop here or skip ahead to [Features and Usage](#features-and-usage).
 If you plan to launch the game using Flash Projector then you need to configure the following: 
 
 1. Click on the Flash Projector profile in the right column  
-1. Change "Is Default" to "Yes"  
-1. Change "Path" to the path of your Flash Projector executable  
+1. Change **Is Default** to `Yes`  
+1. Change **Path** to the path of your Flash Projector executable  
    * You can download Flash Projector from [Adobe's website](https://www.adobe.com/support/flashplayer/debug_downloads.html)  
    * Presumably the path would then be like: `C:\Users\You\Downloads\flashplayer_32_sa.exe`  
-1. Optional: The Game Client path should point to the SWF you wish to load.  
+1. Optional: The **Game Client** path should point to the SWF you wish to load.  
    * The default value uses the official ROTMG game client.  
    * Testing accounts that use this value will automatically be switched to the appropriate testing server.  
 
