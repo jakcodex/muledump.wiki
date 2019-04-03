@@ -77,4 +77,4 @@ You can stop here or skip ahead to [Features and Usage](#features-and-usage).
 1. Profiles allow you to create custom configurations to customize One Click Login.  
 1. Mules can be assigned to specific profiles.  
 1. Testing server accounts are fully supported.  
-1. Testing server mule's assigned a custom OCL profile that uses `www.realmofthemadgod` will automatically adjust to the testing server. 
+1. Testing server mule's assigned a custom OCL profile that uses `www.realmofthemadgod.com` will automatically adjust to the testing server. 
