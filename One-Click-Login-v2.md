@@ -1,3 +1,5 @@
+> _For OCL v1 see the [previous article](https://github.com/jakcodex/muledump/wiki/One-Click-Login-v1)_.
+
 ### Note: Windows and email users only! Sorry everyone else :(
 
 One Click Login version 2 is available as of Muledump 9.6.
@@ -58,14 +60,14 @@ You can stop here or skip ahead to [Features and Usage](#features-and-usage).
 1. When prompted choose the "Reinstall Option".
 
    Example  
-   ![One Click Login Reinstall Option](https://i.imgur.com/mY5H1cV.png)
+   ![One Click Login Reinstall Option](https://i.imgur.com/BhTAzSZ.png)
 
 # Uninstall One Click Login
 
 1. Run any copy of mulelogin.au3 and choose the Uninstall option.
 
    Example  
-   ![One Click Login Uninstall Option](https://i.imgur.com/hDn6xRK.png)
+   ![One Click Login Uninstall Option](https://i.imgur.com/bpG2TsM.png)
 
 # Features and Usage
 
