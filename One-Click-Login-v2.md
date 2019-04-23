@@ -15,19 +15,20 @@ Supported modes are Browser and Flash Projector. You can create custom profiles 
 
 # Install One Click Login
 
-### Install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/) (or download it [directly](https://www.autoitscript.com/cgi-bin/getfile.pl?autoit3/autoit-v3-setup.exe))  
+### Install [AutoIt](http://www.autoitscript.com/site/autoit/downloads/) ([direct download](https://www.autoitscript.com/cgi-bin/getfile.pl?autoit3/autoit-v3-setup.exe))  
 
 ### Run the One Click Login installer
 
 1. **Muledump Local** - The file is located at `/lib/mulelogin.au3` in the Muledump folder.  
-1. **Muledump Online** - You can download the latest file from Github [here](https://raw.githubusercontent.com/jakcodex/muledump/master/lib/mulelogin.au3).
+1. **Muledump Online** - Right click and "Save link as..." [here](https://raw.githubusercontent.com/jakcodex/muledump/master/lib/mulelogin.au3).  
+1. Once the file is located, run it with AutoIt to install One Click Login.
 
 ### Enable One Click Login in Muledump
 
 1. Click **Setup** > **One Click Login** > Change **One Click Login Enabled** to `Yes`
       
    Example  
-   ![One Click Login Manager](https://i.imgur.com/lbsFldy.png)
+   ![One Click Login Manager](https://i.imgur.com/REC6ALv.png)
 
 ### Browser Mode Users
 
@@ -43,20 +44,20 @@ If you plan to launch the game using Flash Projector then you need to configure 
 1. Change **Is Default** to `Yes`  
 1. Change **Path** to the path of your Flash Projector executable  
    * You can download Flash Projector from [Adobe's website](https://www.adobe.com/support/flashplayer/debug_downloads.html)  
-   * Presumably the path would then be like: `C:\Users\You\Downloads\flashplayer_32_sa.exe`  
+   * Example Flash Projector Path: `C:\Users\You\Downloads\flashplayer_32_sa.exe`  
 1. Optional: The **Game Client** path should point to the SWF you wish to load.  
    * The default value uses the official ROTMG game client.  
    * Testing accounts that use this value will automatically be switched to the appropriate testing server.  
 
    Example  
-   ![Flash Projector Configuration Example](https://i.imgur.com/6xkLFTK.png)
+   ![Flash Projector Configuration Example](https://i.imgur.com/mVdhMTt.png)
 
 You can stop here or skip ahead to [Features and Usage](#features-and-usage).
 
 # Update One Click Login
 
-1. Muledump Local: Rerun the install file located at `/lib/mulelogin.au3` in the Muledump folder.  
-1. Muledump Online: Download the latest file [here](https://raw.githubusercontent.com/jakcodex/muledump/master/lib/mulelogin.au3) and rerun it.  
+1. **Muledump Local**: Rerun the install file located at `/lib/mulelogin.au3` in the Muledump folder.  
+1. **Muledump Online**: Right click and "Save link as..." [here](https://raw.githubusercontent.com/jakcodex/muledump/master/lib/mulelogin.au3) and rerun it with AutoIt.  
 1. When prompted choose the "Reinstall Option".
 
    Example  
