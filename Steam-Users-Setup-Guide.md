@@ -2,14 +2,16 @@ Using Steam accounts on Muledump is possible; however, it is a bit complicated i
 
 If you are a Steam user but have linked your account to an email address, then you should use that instead.
 
+Be sure to check out the [Installation and Setup Guide](https://github.com/jakcodex/muledump/wiki/Installation-and-Setup) before moving on to getting your Steam credentials.
+
 Here's an overview of the process this guide will walk you through:
 
 1. Download and install [Fiddler](http://www.telerik.com/fiddler)
-2. Configure Fiddler
-3. Launch ROTMG from Steam and wait until main menu
-4. Locate the /steamworks/getcredentials request
-5. Copy the Steamworks ID and secret from the XML response data
-6. Proceed to Muledump Account Setup
+1. Configure Fiddler
+1. Launch ROTMG from Steam and wait until main menu
+1. Locate the /steamworks/getcredentials request
+1. Copy the Steamworks ID and secret from the XML response data
+1. Proceed to Muledump Account Setup
 
 ## Step 1 - Download and Install Fiddler
 
