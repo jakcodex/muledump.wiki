@@ -51,7 +51,7 @@ Download and installed on your computer. Update only when you want to.
 
 You can download the latest release from [https://github.com/jakcodex/muledump/releases](https://github.com/jakcodex/muledump/releases). Save it somewhere safe.
 
-<img src="https://i.imgur.com/0YaK9Cc.png">
+<img src="https://i.imgur.com/5clsbDr.png">
 
 #### Step 2 - Extract Muledump from Zip
 
@@ -119,7 +119,7 @@ Save it somewhere safe and secure. It contains all your account usernames and pa
 
 Automatic and manual backups are stored in your browser's local storage; however, they can accidentally be deleted.
 
-<img src="https://i.imgur.com/Sj4JGoK.png">
+<img src="https://i.imgur.com/zyVVifx.png">
 
 #### Step 5 - Reload
 
@@ -129,29 +129,29 @@ Refresh the page and you're all set!
 
 If you have problems connecting to your account, the CORS Assistant will attempt to help you resolve the problem.
 
-<img src="https://i.imgur.com/MhM6RYU.png">
+<img src="https://i.imgur.com/9RBNJPW.png">
 
 # About Muledump
 
 Muledump displays a lot of information about your account. Character stats, progress, inventory, equipment, backpacks, vaults, gift chests, and more.
 
-<img src="https://i.imgur.com/7b4Hopt.png">
+<img src="https://i.imgur.com/MmWiRhL.png">
 
 It also shows your character progress, stats, and goals.
 
-<img src="https://i.imgur.com/caCp2J2.png">
+<img src="https://i.imgur.com/pBJNSXU.png">
 
 The options menu allows you to control what is displayed.
 
-<img src="https://i.imgur.com/LyLb6ys.png">
+<img src="https://i.imgur.com/oQy1Laf.png">
 
 Click the setup button to open the SetupTools menu.
 
-<img src="https://i.imgur.com/j3XXCxK.png">
+<img src="https://i.imgur.com/GDe0SOq.png">
 
 There are a large number of settings you can configure.
 
-<img src="https://i.imgur.com/cTPhX52.png">
+<img src="https://i.imgur.com/GnKdvy4.png">
 
 #### Documentation for SetupTools can be located at https://jakcodex.github.io/muledump/docs/setuptools/.
 
