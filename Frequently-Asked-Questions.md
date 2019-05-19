@@ -9,6 +9,8 @@
 
 [How can I setup One Click Login?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#how-can-i-setup-one-click-login)
 
+[Why is One Click Login with Flash Projector not working in Firefox?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#why-is-one-click-login-with-flash-projector-not-working-in-firefox)
+
 [What is SetupTools?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#what-is-setuptools)
 
 [Does SetupTools require I use Muledump Online?](https://github.com/jakcodex/muledump/wiki/Frequently-Asked-Questions#does-setuptools-require-i-use-muledump-online)
@@ -58,6 +60,13 @@ Check out the [Kongregate Users Setup Guide](https://github.com/jakcodex/muledum
 ### How can I setup One Click Login?
 
 Check out the [One Click Login](https://github.com/jakcodex/muledump/wiki/One-Click-Login) wiki page for more information.
+
+### Why is One Click Login with Flash Projector not working in Firefox?
+
+* Open the OCL Manager and then choose your Flash Projector profile.  
+* Click the Advanced button  
+* Erase the value set for "Update Paths"  
+* Hit save and try again
 
 ### What is SetupTools?
 
