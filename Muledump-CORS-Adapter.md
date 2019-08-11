@@ -1,3 +1,5 @@
+#### Warning: Google Chrome v76 [breaks this CORS Adapter](https://github.com/jakcodex/muledump/wiki/Chrome-v76-Breaking-Changes). Click for more info.
+
 # Jakcodex/Muledump CORS Adapter
 
 The Muledump CORS Adapter is a browser extension available to Chrome, Opera, and Firefox users which enables the browser to communicate with ROTMG game servers. It is a required extension in order to use Muledump.
