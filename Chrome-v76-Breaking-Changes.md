@@ -6,7 +6,9 @@ We recommend that you upgrade to [Opera](https://www.opera.com). This will remai
 
 If you wish to remain on Chrome, it is possible to resolve this issue by changing a browser setting. 
 
-#### `This is not a recommended action as it disables a portion of browser security. Use at your own risk.`
+#### `This is not a recommended action as it disables a portion of browser security.`
+
+#### `Use at your own risk.`
 
 1. Navigate to `chrome://flags/#out-of-blink-cors`
 1. Set to `Disabled`  
