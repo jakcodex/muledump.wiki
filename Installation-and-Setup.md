@@ -17,15 +17,17 @@ Join us at the Jakcodex/Muledump [Discord server](https://discord.gg/JFS5fqW) if
 
 # Requirements
 
-Jakcodex/Muledump is officially supported on Chrome, Firefox, and Opera. IE and Edge are not compatible.
+Jakcodex/Muledump is officially supported on Opera, Firefox, and Chrome. IE and Edge are not compatible.
+
+Jakcodex/Muledump recommends [Opera](https://www.opera.com/).
 
 #### Step 1 - Install Extension
 
-1. Chrome Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
+1. Opera Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
 1. Firefox Addon: [Jakcodex/Muledump CORS Adapter for Firefox](https://addons.mozilla.org/en-US/firefox/addon/muledump-cors-adapter/)
-1. Opera requires two extensions:  
-   1. Opera Extension: [Download Chrome Extensions](https://addons.opera.com/en/extensions/details/download-chrome-extension-9/?display=en)
+1. Chrome requires an extension and settings change (not recommended anymore)
    1. Chrome Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
+   1. Chrome settings change: Read more at [Chrome v76 Breaking Changes](https://github.com/jakcodex/muledump/wiki/Chrome-v76-Breaking-Changes)
 
 #### Step 2 - That's it!
 
