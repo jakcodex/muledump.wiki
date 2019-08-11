@@ -24,6 +24,7 @@ Jakcodex/Muledump recommends [Opera](https://www.opera.com/).
 #### Step 1 - Install Extension
 
 1. Opera Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
+   1. Certain versions of Opera may need this extension installed first: [Install Chrome Extensions](https://addons.opera.com/en/extensions/details/install-chrome-extensions/)
 1. Firefox Addon: [Jakcodex/Muledump CORS Adapter for Firefox](https://addons.mozilla.org/en-US/firefox/addon/muledump-cors-adapter/)
 1. Chrome requires an extension and settings change (not recommended anymore)
    1. Chrome Extension: [Jakcodex/Muledump CORS Adapter for Chrome](https://chrome.google.com/webstore/detail/jakcodexmuledump-cors-ada/iimhkldbldnmapepklmeeinclchfkddd)  
